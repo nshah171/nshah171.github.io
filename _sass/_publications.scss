@@ -39,12 +39,29 @@
     li {
       margin-bottom: 1rem;
 
-      .preview {
-        display: inline-block;
-      }
-
       .abbr {
         margin-bottom: 0.5rem;
+
+        figure {
+          margin: 0;
+        }
+
+        .preview {
+          display: block;
+          width: auto;
+          max-width: 100%;
+          max-height: 5.5rem;
+          margin-inline: auto;
+        }
+
+        @media (max-width: 575.98px) {
+          flex: 0 0 100%;
+
+          figure,
+          abbr {
+            max-width: 11rem;
+          }
+        }
 
         abbr {
           display: inline-block;
