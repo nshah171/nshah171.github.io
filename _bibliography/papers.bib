@@ -1,3 +1,79 @@
+@inproceedings{shi2026incagg,
+  title = {IncAgg: Efficient Memory-Enhanced Graph Learning via Incremental Aggregation},
+  author = {Xingyue Shi and Zhichao Hou and Jiahao Zhang and Suhang Wang and Tong Zhao and Neil Shah and Xiaorui Liu},
+  booktitle = {Conference on Neural Information Processing Systems},
+  year = {2026},
+  abbr = {NeurIPS},
+  html = {https://neurips.cc/virtual/2026/poster/150515},
+  pdf = {https://openreview.net/pdf?id=hX0lLa5bcj},
+  preview = {shi2026incagg.png}
+}
+
+@inproceedings{zheng2026routepo,
+  title = {RoutePO: Personalized Routing Policy Optimization for LLM-based Multi-Channel Recall},
+  author = {Zaiyi Zheng and Yaochen Zhu and Mingxuan Ju and Tong Zhao and Neil Shah and Jundong Li},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP},
+  year = {2026},
+  abbr = {EMNLP Findings},
+  html = {https://aclanthology.org/2026.findings-emnlp.784},
+  pdf = {https://aclanthology.org/2026.findings-emnlp.784.pdf},
+  preview = {zheng2026routepo.png}
+}
+
+@inproceedings{ma2026breaking,
+  title = {Breaking Information Cocoons: A Hyperbolic Framework for Balancing Exploration and Exploitation in Recommender Systems},
+  author = {Qiyao Ma and Menglin Yang and Mingxuan Ju and Tong Zhao and Neil Shah and Rex Ying},
+  booktitle = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining},
+  year = {2026},
+  abbr = {KDD},
+  html = {https://doi.org/10.1145/3770855.3817909},
+  preview = {ma2026breaking.png}
+}
+
+@article{liu2026forging,
+  title = {Forging More Tasks into Better Harnesses: Agentic Harness Evolution via Successive Scale Racing},
+  author = {Jingzhe Liu and Jiliang Tang and Tong Zhao and Neil Shah and Clark Mingxuan Ju},
+  journal = {arXiv preprint},
+  year = {2026},
+  abbr = {preprint},
+  pdf = {https://arxiv.org/pdf/2610.28815},
+  arxiv = {2610.28815},
+  preview = {liu2026forging.png}
+}
+
+@article{bhaumik2026cluster,
+  title = {Cluster Validation Indices as Self-Supervised Objectives for Text Representation Learning},
+  author = {Kishor Kumar Bhaumik and Nicolas Roque dos Santos and Neil Shah and Jia Chen and Evangelos E. Papalexakis},
+  journal = {arXiv preprint},
+  year = {2026},
+  abbr = {preprint},
+  pdf = {https://arxiv.org/pdf/2610.04830},
+  arxiv = {2610.04830},
+  preview = {bhaumik2026cluster.png}
+}
+
+@article{loveland2026preserving,
+  title = {Preserving Item Semantics for Free: Rethinking Token Initialization in LLM-Based Generative Recommendation},
+  author = {Donald Loveland and Liam Collins and Bhuvesh Kumar and Danai Koutra and Neil Shah},
+  journal = {arXiv preprint},
+  year = {2026},
+  abbr = {preprint},
+  pdf = {https://arxiv.org/pdf/2608.07816},
+  arxiv = {2608.07816},
+  preview = {loveland2026preserving.png}
+}
+
+@article{kim2026memorization,
+  title = {Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training},
+  author = {Sunwoo Kim and Sunkyung Lee and Clark Mingxuan Ju and Donald Loveland and Bhuvesh Kumar and Kijung Shin and Neil Shah and Liam Collins},
+  journal = {arXiv preprint},
+  year = {2026},
+  abbr = {preprint},
+  pdf = {https://arxiv.org/pdf/2606.17276},
+  arxiv = {2606.17276},
+  preview = {kim2026memorization.png}
+}
+
 @inproceedings{kim2026retrievalaugcikm,
   title = {Retrieval-Augmented Generation for LLM-based Recommender Systems: A Comprehensive Survey},
   author = {Sunwoo Kim and Geon Lee and Kyungho Kim and Liam Collins and Neil Shah and Kijung Shin},
@@ -212,6 +288,16 @@
   preview = {chen2026memreccollab.png},
   code = {https://github.com/rutgerswiselab/memrec},
   abstract = {The evolution of recommender systems has shifted preference storage from rating matrices and dense embeddings to semantic memory in the agentic era. Yet existing agents rely on isolated memory, overlooking crucial collaborative signals. Bridging this gap is hindered by the dual challenges of distilling vast graph contexts without overwhelming reasoning agents with cognitive load, and evolving the collaborative memory efficiently without incurring prohibitive computational costs. To address this, we propose MemRec, a framework that architecturally decouples reasoning from memory management to enable efficient collaborative augmentation. MemRec introduces a dedicated, cost-effective LM_Mem to manage a dynamic collaborative memory graph, serving synthesized, high-signal context to a downstream LLM_Rec. The framework operates via a practical pipeline featuring efficient retrieval and cost-effective asynchronous graph propagation that evolves memory in the background. Extensive experiments on four benchmarks demonstrate that MemRec achieves state-of-the-art performance. Furthermore, architectural analysis confirms its flexibility, establishing a new Pareto frontier that balances reasoning quality, cost, and privacy through support for diverse deployments, including local open-source models. Code:https://github.com/rutgerswiselab/memrec and Homepage: https://memrec.weixinchen.com}
+}
+
+@inproceedings{soga2025virtualgcn,
+  title = {VirtualGCN - Enhancing Graph Collaborative Filtering with Virtual Interactions},
+  author = {Patrick Soga and Yushun Dong and Yaochen Zhu and Jundong Li and Tong Zhao and Neil Shah},
+  booktitle = {IEEE International Conference on Big Data},
+  year = {2025},
+  abbr = {IEEE BigData},
+  html = {https://doi.org/10.1109/BIGDATA66926.2025.11402411},
+  preview = {soga2025virtualgcn.png}
 }
 
 @article{shah2025maskeddiffus,
@@ -514,6 +600,17 @@
   arxiv = {2403.18280},
   preview = {shiao2025improvingout.png},
   abstract = {Recommendation systems (RS) are an increasingly relevant area for both academic and industry researchers, given their widespread impact on the daily online experiences of billions of users. One common issue in real RS is the cold-start problem, where users and items may not contain enough information to produce high-quality recommendations. This work focuses on a complementary problem: recommending new users and items unseen (out-of-vocabulary, or OOV) at training time. This setting is known as the inductive setting and is especially problematic for factorization-based models, which rely on encoding only those users/items seen at training time with fixed parameter vectors. Many existing solutions applied in practice are often naive, such as assigning OOV users/items to random buckets. In this work, we tackle this problem and propose approaches that better leverage available user/item features to improve OOV handling at the embedding table level. We discuss general-purpose plug-and-play approaches that are easily applicable to most RS models and improve inductive performance without negatively impacting transductive model performance. We extensively evaluate 9 OOV embedding methods on 5 models across 4 datasets (spanning different domains). One of these datasets is a proprietary production dataset from a prominent RS employed by a large social platform serving hundreds of millions of daily active users. In our experiments, we find that several proposed methods that exploit feature similarity using LSH consistently outperform alternatives on most model-dataset combinations, with the best method showing a mean improvement of 3.74\% over the industry standard baseline in inductive performance. We release our code and hope our work helps practitioners make more informed decisions when handling OOV for their RS and further inspires academic research into improving OOV support in RS.}
+}
+
+@article{liu2024onemodel,
+  title = {One Model for One Graph: A New Perspective for Pretraining with Cross-domain Graphs},
+  author = {Jingzhe Liu and Haitao Mao and Zhikai Chen and Bingheng Li and Wenqi Fan and Mingxuan Ju and Tong Zhao and Neil Shah and Jiliang Tang},
+  journal = {arXiv preprint},
+  year = {2024},
+  abbr = {preprint},
+  pdf = {https://arxiv.org/pdf/2412.00315},
+  arxiv = {2412.00315},
+  preview = {liu2024onemodel.png}
 }
 
 @inproceedings{liu2024towardsneura,
@@ -1064,6 +1161,17 @@
   code = {https://github.com/hyeonjeong1/cutnpeel},
   preview = {finding-bi-cliques.png},
   abstract = {A variety of tasks on dynamic graphs, including anomaly detection, community detection, compression, and graph understanding, have been formulated as problems of identifying constituent (near) bi-cliques (i.e., complete bipartite graphs). Even when we restrict our attention to maximal ones, there can be exponentially many near bi-cliques, and thus finding all of them is practically impossible for large graphs. Then, two questions naturally arise: (Q1) What is a "good" set of near bi-cliques? That is, given a set of near bi-cliques in the input dynamic graph, how should we evaluate its quality? (Q2) Given a large dynamic graph, how can we rapidly identify a high-quality set of near bi-cliques in it? Regarding Q1, we measure how concisely, precisely, and exhaustively a given set of near bi-cliques describes the input dynamic graph. We combine these three perspectives systematically on the Minimum Description Length principle. Regarding Q2, we propose CutNPeel, a fast search algorithm for a high-quality set of near bi-cliques. By adaptively re-partitioning the input graph, CutNPeel reduces the search space and at the same time improves the search quality. Our experiments using six real-world dynamic graphs demonstrate that CutNPeel is (a) High-quality: providing near bi-cliques of up to 51.2\% better quality than its state-of-the-art competitors, (b) Fast: up to 68.8x faster than the next-best competitor, and (c) Scalable: scaling to graphs with 134 million edges. We also show successful applications of CutNPeel to graph compression and pattern discovery.}
+}
+
+@article{abdali2021knh,
+  title = {KNH: Multi-View Modeling with K-Nearest Hyperplanes Graph for Misinformation Detection},
+  author = {Sara Abdali and Neil Shah and Evangelos E. Papalexakis},
+  journal = {arXiv preprint},
+  year = {2021},
+  abbr = {preprint},
+  pdf = {https://arxiv.org/pdf/2102.07857},
+  arxiv = {2102.07857},
+  preview = {abdali2021knh.png}
 }
 
 @inproceedings{zhao2021actionsequen,
